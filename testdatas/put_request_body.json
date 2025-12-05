@@ -1,0 +1,12 @@
+{
+  "firstname": "Muruga",
+  "lastname": "Brown",
+  "totalprice": 234,
+  "depositpaid": "False",
+  "bookingdates":
+        {
+            "checkin": "2012-11-25",
+            "checkout": "2025-12-11"
+        },
+  "additionalneeds": "Girl"
+}

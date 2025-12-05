@@ -1,0 +1,12 @@
+{
+  "firstname": "Jim",
+  "lastname": "Brown",
+  "totalprice": 111,
+  "depositpaid": "True",
+  "bookingdates":
+        {
+            "checkin": "2018-11-25",
+            "checkout": "2025-12-11"
+        },
+  "additionalneeds": "Breakfast"
+}
